@@ -1,0 +1,105 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.row {
+    margin: 10px;
+}
+
+.card {
+    border: 2px solid black;
+    padding: 40px;
+    margin: 10px auto;
+    width: 400px;
+    min-height: 100px;
+    font-size: 24px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+input {
+    margin: 5px;
+}
+
+button {
+    margin: 5px;
+    padding: 5px 10px;
+}
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: white;
+    border: 2px solid black;
+    padding: 30px;
+    width: 500px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+.editor-card {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.card-field {
+    flex: 1;
+    min-height: 40px;
+    position: relative;
+}
+
+.display {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+    background: #f9f9f9;
+    min-height: 30px;
+    display: flex;
+    align-items: center;
+    word-break: break-word;
+}
+
+.display mjx-container {
+    display: inline !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.display:hover {
+    background: #f0f0f0;
+    border-color: #bbb;
+}
+
+.edit-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #007bff;
+    border-radius: 3px;
+    font-family: monospace;
+    font-size: 14px;
+    box-sizing: border-box;
+}

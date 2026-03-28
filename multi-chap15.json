@@ -1,0 +1,22 @@
+{
+  "name": "multi-chap15",
+  "last_modified": "2026-03-28",
+  "cards": [
+    {
+      "term": "inverse square field",
+      "definition": "$$\\vec{F}(x,y,z)=\\frac{k}{||\\vec{r}||^2}\\vec{u}$$"
+    },
+    {
+      "term": "conservative if and only if in general",
+      "definition": "curl$$\\vec{F}=\\vec{}0$$"
+    },
+    {
+      "term": "conservative 2d",
+      "definition": "$$\\frac{\\partial N}{\\partial x}=\\frac{\\partial M}{\\partial y}$$"
+    },
+    {
+      "term": "curl of $$\\vec{F}$$",
+      "definition": "$$\\vec{f}\\newline \\vec{a}$$"
+    }
+  ]
+}
